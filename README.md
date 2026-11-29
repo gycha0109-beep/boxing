@@ -1,9 +1,31 @@
-﻿# UNDERGROUND
+# UNDERGROUND
 
-A Godot project for a superhuman underground fighter training tycoon.
+**지하 격투장 격투가 육성 타이쿤 게임**
 
-The repository has been reset to a clean project foundation. Game systems, assets, data, tests, and design documents will be added only from the newly approved specification.
+UNDERGROUND는 지하 격투장을 무대로, 플레이어가 한 명의 격투가를 집중적으로 육성하는 시뮬레이션 타이쿤 게임입니다.
 
-## Run
+훈련과 성장, 자금 운용, 컨디션 관리 등 육성 과정에서 내린 선택이 격투가의 능력과 경기 결과에 영향을 줍니다. 경기는 자동 진행이 아니라 플레이어가 직접 조작합니다.
 
-Open `project.godot` with Godot 4.7.x stable and run the main scene.
+## 핵심 게임 방향
+
+- **장르:** 지하 격투장 격투가 육성 타이쿤 시뮬레이션
+- **세계관:** 언더그라운드 격투장과 초인 격투가들이 존재하는 세계
+- **육성 대상:** 한 명의 격투가를 집중적으로 육성
+- **핵심 플레이:** 훈련·성장·자금 및 컨디션 관리
+- **경기 방식:** 플레이어 직접 조작 전투
+- **핵심 재미:** 육성 과정의 선택과 투자가 실제 전투력 및 경기 결과로 이어지는 성장 루프
+
+## 개발 원칙
+
+- 게임빌 프로야구와 같은 캐릭터 육성 타이쿤의 재미를 중심에 둡니다.
+- 격투가 육성과 직접 조작 전투가 하나의 플레이 흐름으로 연결되어야 합니다.
+- 복싱 경기나 복싱 커리어 시뮬레이터를 목표로 하지 않습니다.
+- 기존 복싱 프로젝트의 시스템을 그대로 가져오지 않고, 확정된 게임 명세에 맞춰 새로 설계합니다.
+
+## 프로젝트 실행
+
+Godot 4 프로젝트입니다. `project.godot`를 Godot에서 열어 실행합니다.
+
+## 개발 상태
+
+현재 저장소는 새 게임 개발을 위한 초기 상태입니다. 세부 시스템과 콘텐츠는 전체 게임 명세를 확정한 뒤 단계적으로 구현합니다.
